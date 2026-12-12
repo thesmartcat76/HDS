@@ -1,14 +1,12 @@
 // HDS Service Worker — enables offline use
-const CACHE = 'hds-v1';
+const CACHE = 'hds-v2';
 const ASSETS = [
-  '/',
-  '/index.html',
-  '/manifest.json',
-  '/src/hds-interpreter.js',
-  '/src/app.js',
-  '/src/style.css',
-  '/icon-192.png',
-  '/icon-512.png',
+  './',
+  './index.html',
+  './manifest.json',
+  './hds-interpreter.js',
+  './app.js',
+  './style.css',
 ];
 
 self.addEventListener('install', e => {
